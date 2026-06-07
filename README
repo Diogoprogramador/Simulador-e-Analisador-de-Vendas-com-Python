@@ -1,0 +1,40 @@
+# 📊 Simulador e Analisador de Vendas com Python
+
+Este projeto automatiza a criação de um ecossistema de dados fictício focado em transações comerciais. O script realiza desde a geração pseudo-aleatória de dados brutos de mercado até o tratamento e a criação de relatórios visuais consolidados de desempenho.
+
+## 🛠️ Tecnologias Utilizadas
+
+*   **Python 3.x**
+*   **Matplotlib** & **Seaborn**: Para a renderização técnica de gráficos estatísticos.
+*   **Biblioteca Padrão (CSV, Random, Datetime, Collections)**: Para engenharia, manipulação e cálculo dos dados brutos.
+
+## 📈 Resultados da Análise
+
+O pipeline transforma os registros de vendas gerados em relatórios visuais executivos de fácil leitura, salvando os insights diretamente em imagens de alta resolução (`.jpg`) prontas para apresentação.
+
+### 1. Faturamento e Representatividade por Categoria (`vendas_por_categoria.jpg`)
+Análise comparativa em gráfico de barras horizontais que identifica o volume financeiro movimentado por cada uma das verticais de produtos. O gráfico exibe textualmente na ponta de cada barra:
+*   O faturamento bruto em Reais (R$).
+*   A **porcentagem de representatividade** daquela categoria sobre o faturamento total da empresa.
+
+### 2. Tendência Temporal de Vendas (`tendencia_vendas_mensal.jpg`)
+Gráfico de linha cronológica detalhando as flutuações e o desempenho de faturamento mês a mês. Essencial para identificar padrões de sazonalidade e picos de demanda.
+
+## 📂 Estrutura do Repositório
+
+*   `analise_vendas.py`: Script principal contendo o pipeline estruturado de dados.
+*   `vendas_por_categoria.jpg`: Gráfico gerado contendo o faturamento segmentado por produto e porcentagem.
+*   `tendencia_vendas_mensal.jpg`: Gráfico gerado contendo o histórico temporal financeiro.
+
+## 🚀 Como Executar o Projeto
+
+1. Certifique-se de ter as dependências instaladas em seu ambiente:
+   ```bash
+   pip install matplotlib seaborn
+   ```
+2. Abra o arquivo `analise_vendas.py` e verifique/ajuste a variável `PASTA_SAIDA` com o caminho do seu diretório local.
+3. Execute o pipeline:
+   ```bash
+   python analise_vendas.py
+   ```
+4. Os arquivos finais estarão disponíveis na pasta configurada para o upload manual no GitHub.

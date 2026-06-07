@@ -1,0 +1,17 @@
+============================================================
+RELATÓRIO DE ANÁLISE DE VENDAS
+============================================================
+
+RESUMO EXECUTIVO:
+- Total de vendas: R$ 1,112,698.09
+- Média por transação: R$ 1112.70
+- Categoria líder: Eletrônicos
+
+Distribuição por categoria:
+  Alimentos: R$ 202,156.32 (18.2%)
+  Casa: R$ 220,141.23 (19.8%)
+  Eletrônicos: R$ 249,794.67 (22.4%)
+  Esportes: R$ 221,356.05 (19.9%)
+  Roupas: R$ 219,249.82 (19.7%)
+
+============================================================
